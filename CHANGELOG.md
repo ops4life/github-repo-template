@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file.
 
+## [1.18.2](https://github.com/ops4life/github-repo-template/compare/v1.18.1...v1.18.2) (2026-12-10)
+
+
+### Bug Fixes
+
+* **ci:** reuse single branch in update-license workflow ([#64](https://github.com/ops4life/github-repo-template/issues/64)) ([be6e87c](https://github.com/ops4life/github-repo-template/commit/be6e87c8ccc342a57d350648cd5f5d92b592bac1))
+
 ## [1.18.1](https://github.com/ops4life/github-repo-template/compare/v1.18.0...v1.18.1) (2026-11-16)
 
 
