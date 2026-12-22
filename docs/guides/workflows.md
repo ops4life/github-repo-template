@@ -352,7 +352,7 @@ Actions tab → Pre-commit Auto-update → Run workflow
 # .github/workflows/cleanup-caches.yaml
 name: Cleanup caches
 on:
-  pull_request_target:
+  pull_request:
     types: [closed]
 ```
 

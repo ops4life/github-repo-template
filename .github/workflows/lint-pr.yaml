@@ -1,12 +1,16 @@
 name: Lint PR
 
 on:
-  pull_request_target:
+  pull_request:
     types:
       - opened
       - edited
       - synchronize
       - reopened
+
+# Dependabot tokens are read-only unless raised here. Fork PRs stay read-only: no comment, check still fails.
+permissions:
+  pull-requests: write
 
 jobs:
   main:
